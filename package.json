@@ -1,0 +1,22 @@
+{
+  "name": "tracking_script",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.10",
+    "@babel/preset-env": "^7.26.9",
+    "@rollup/plugin-babel": "^6.0.4",
+    "terser": "^5.39.0",
+    "vite": "^6.2.0"
+  },
+  "dependencies": {
+    "@fingerprintjs/fingerprintjs": "^4.6.1",
+    "crypto-js": "^4.2.0"
+  }
+}
